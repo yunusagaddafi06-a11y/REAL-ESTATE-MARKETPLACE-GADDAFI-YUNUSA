@@ -1,129 +1,135 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="ha">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GADDAFI REAL ESTATE MARKETPLACE</title><style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f4f6f8;color:#222}
-header{background:#073b2b;color:white;padding:25px 15px;text-align:center}
-header h1{font-size:27px}
-header p{margin-top:10px}
-nav{background:#092b22;padding:15px;text-align:center}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-.hero{background:linear-gradient(135deg,#075c3d,#102e25);color:white;text-align:center;padding:75px 15px}
-.hero h2{font-size:32px;margin-bottom:15px}
-.hero p{font-size:17px;margin-bottom:25px}
-button,.btn{background:#159957;color:white;border:0;padding:14px 22px;border-radius:7px;text-decoration:none;cursor:pointer;display:inline-block}
-section{padding:45px 15px;text-align:center}
-section h2{margin-bottom:25px;color:#073b2b}
-.search{max-width:700px;margin:auto}
-.search input,.search select{padding:13px;margin:5px;width:95%;max-width:300px;border:1px solid #ccc;border-radius:6px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;max-width:1100px;margin:auto}
-.card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 3px 12px #0001;text-align:left}
-.card img{width:100%;height:190px;object-fit:cover}
-.card-content{padding:18px}
-.card h3{color:#075c3d;margin-bottom:10px}
-.price{color:#159957;font-weight:bold;margin:12px 0}
-.card p{margin:7px 0}
-.card a{margin-top:10px}
-.about{background:#e5eee9;line-height:1.8}
-.contact{background:#073b2b;color:white}
-footer{background:#092b22;color:white;text-align:center;padding:20px}
-.whatsapp{position:fixed;bottom:20px;right:15px;background:#25D366;color:white;padding:15px;border-radius:30px;text-decoration:none;font-weight:bold;z-index:10}
-</style></head><body><header>
-<h1>GADDAFI REAL ESTATE</h1>
-<p>Your Trusted Property Marketplace in Nigeria</p>
-</header><nav>
-<a href="#home">Home</a>
-<a href="#properties">Properties</a>
-<a href="#about">About Us</a>
-<a href="#contact">Contact</a>
-</nav><div class="hero" id="home">
-<h2>Find Your Dream Home</h2>
-<p>Buy, Sell and Rent Houses, Lands and Farms Across Nigeria.</p>
-<a href="#properties" class="btn">Explore Properties</a>
-</div><section>
-<h2>Find Your Property</h2>
-<div class="search">
-<input type="search" id="search" placeholder="Search property or location..." oninput="filterProperties()">
-<select id="type" onchange="filterProperties()">
-<option value="">All Properties</option>
-<option value="House">Houses</option>
-<option value="Land">Lands</option>
-<option value="Farm">Farms</option>
-<option value="Rent">Rentals</option>
-</select>
-</div>
-</section><section id="properties">
-<h2>Available Properties</h2>
-<div class="grid" id="propertyGrid"><div class="card" data-type="House">
-<img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700" alt="Modern house">
-<div class="card-content">
-<h3>Luxury House</h3>
-<p>Location: Abuja, Nigeria</p>
-<p>Beautiful modern property.</p>
-<div class="price">Contact for Price</div>
-<a class="btn" href="https://wa.me/2349027238173?text=I%20am%20interested%20in%20the%20Luxury%20House">Contact Seller</a>
-</div>
-</div><div class="card" data-type="Land">
-<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700" alt="Land">
-<div class="card-content">
-<h3>Available Land</h3>
-<p>Location: Kano, Nigeria</p>
-<p>Land available for sale.</p>
-<div class="price">Contact for Price</div>
-<a class="btn" href="https://wa.me/2349027238173?text=I%20am%20interested%20in%20the%20Land">Contact Seller</a>
-</div>
-</div><div class="card" data-type="Farm">
-<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700" alt="Farm">
-<div class="card-content">
-<h3>Agricultural Farm</h3>
-<p>Location: Kaduna, Nigeria</p>
-<p>Farm land available.</p>
-<div class="price">Contact for Price</div>
-<a class="btn" href="https://wa.me/2349027238173?text=I%20am%20interested%20in%20the%20Farm">Contact Seller</a>
-</div>
-</div><div class="card" data-type="Rent">
-<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700" alt="Rental house">
-<div class="card-content">
-<h3>Modern Rental House</h3>
-<p>Location: Lagos, Nigeria</p>
-<p>House available for rent.</p>
-<div class="price">Contact for Price</div>
-<a class="btn" href="https://wa.me/2349027238173?text=I%20am%20interested%20in%20the%20Rental%20House">Contact Seller</a>
-</div>
-</div></div>
-</section><section class="about" id="about">
-<h2>About GADDAFI REAL ESTATE</h2>
-<p>
-GADDAFI REAL ESTATE is a property marketplace in Nigeria.
-We connect buyers, sellers and tenants with property opportunities.
-We deal in houses, lands, farms and rental properties.
-</p>
-<p>
-Muna taimaka wa mutane wajen saye, sayarwa da haya
-na gidaje, filaye da gonaki a Najeriya.
-</p>
-</section><section class="contact" id="contact">
-<h2 style="color:white">Contact Our Company</h2>
-<p>GADDAFI REAL ESTATE MARKETPLACE</p>
-<p>WhatsApp: 09027238173</p>
-<br>
-<a class="btn" href="https://wa.me/2349027238173">Chat With Us on WhatsApp</a>
-</section><footer>
-<p>© 2026 GADDAFI REAL ESTATE MARKETPLACE</p>
-<p>All Rights Reserved.</p>
-</footer><a class="whatsapp" href="https://wa.me/2349027238173">WhatsApp Us</a>
-
+<meta name="theme-color" content="#073b2b">
+<title>GADDAFI REAL ESTATE MARKETPLACE</title>
+<style>
+:root{--green:#073b2b;--green2:#0b6046;--gold:#e9b949;--bg:#f4f7f5;--ink:#17231e}
+*{box-sizing:border-box}body{margin:0;font-family:Arial, sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--green);color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-size:21px;font-weight:800}.brand span{color:var(--gold)}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:600}
+select,input,textarea,button{font:inherit}button,.btn{border:0;border-radius:10px;padding:12px 17px;cursor:pointer;font-weight:700;text-decoration:none;display:inline-block}
+.lang{padding:9px;border-radius:8px}.hero{padding:65px 6%;background:linear-gradient(135deg,#0b6046,#092f26);color:white;text-align:center}
+.hero h1{font-size:clamp(30px,6vw,48px);margin:0 0 14px}.hero p{font-size:18px;line-height:1.6;max-width:720px;margin:0 auto 25px}
+.gold{background:var(--gold);color:#17231e}.green{background:var(--green2);color:white}.light{background:white;color:var(--green);border:1px solid #dce5df}
+.wrap{max-width:1100px;margin:auto;padding:32px 18px}.searchbox,.panel{background:white;padding:20px;border-radius:16px;box-shadow:0 5px 22px #102b1a12}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:10px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #d6ded9;border-radius:9px;background:white}
+h2{color:var(--green)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:22px}
+.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 4px 18px #102b1a12}
+.card img{width:100%;height:180px;object-fit:cover;background:#e4ece7}.cardbody{padding:16px}.price{font-weight:800;color:var(--green2);font-size:19px}.muted{color:#64736b;font-size:14px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}
+label{display:block;font-weight:700;margin-bottom:6px}.field{margin-bottom:12px}
+.hidden{display:none!important}.badge{display:inline-block;padding:5px 9px;border-radius:20px;background:#fff1c9;color:#765400;font-size:12px;font-weight:700}
+footer{background:var(--green);color:white;text-align:center;padding:25px;margin-top:35px}
+.whatsapp{position:fixed;right:16px;bottom:18px;background:#20c968;color:white;border-radius:40px;padding:14px 18px;box-shadow:0 5px 20px #0003;z-index:5}
+.notice{background:#fff7df;padding:12px;border-radius:9px;font-size:14px;line-height:1.5}
+@media(max-width:650px){header{align-items:flex-start}.filters,.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.hero{padding:48px 20px}nav{gap:12px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">GADDAFI <span>REAL ESTATE</span></div>
+ <nav><a href="#home" data-ha="Gida" data-en="Home">Gida</a><a href="#properties" data-ha="Kadarori" data-en="Properties">Kadarori</a><a href="#post" data-ha="Saka Talla" data-en="Post Listing">Saka Talla</a><a href="#about" data-ha="Game da Mu" data-en="About">Game da Mu</a></nav>
+ <select class="lang" id="language" aria-label="Language"><option value="ha">Hausa</option><option value="en">English</option></select>
+</header>
+<section class="hero" id="home">
+ <h1 data-ha="Nemo ko tallata gida, fili da gona cikin sauƙi." data-en="Find or list houses, land and farms with ease.">Nemo ko tallata gida, fili da gona cikin sauƙi.</h1>
+ <p data-ha="GADDAFI REAL ESTATE MARKETPLACE — kasuwar kadarori da ke haɗa masu sayarwa, masu haya da masu nema." data-en="GADDAFI REAL ESTATE MARKETPLACE — connecting property sellers, landlords, buyers and tenants.">GADDAFI REAL ESTATE MARKETPLACE — kasuwar kadarori da ke haɗa masu sayarwa, masu haya da masu nema.</p>
+ <a class="btn gold" href="#properties" data-ha="Duba Kadarori" data-en="Explore Properties">Duba Kadarori</a>
+</section>
+<main class="wrap">
+ <section id="properties">
+  <h2 data-ha="Nemi kadararka" data-en="Find a Property">Nemi kadararka</h2>
+  <div class="searchbox">
+   <div class="filters">
+    <input id="search" placeholder="Nemi Kano, gida, fili...">
+    <select id="type"><option value="">Dukkan nau'i</option><option>Gida</option><option>Fili</option><option>Gona</option><option>Shop</option></select>
+    <select id="purpose"><option value="">Dukkan ciniki</option><option>Sayarwa</option><option>Haya</option></select>
+    <button class="green" id="searchBtn" data-ha="Nema" data-en="Search">Nema</button>
+   </div>
+  </div>
+  <div class="grid" id="listingGrid"></div>
+  <p id="empty" class="muted"></p>
+ </section>
+ <section id="post" class="wrap">
+  <h2 data-ha="Saka sabon talla" data-en="Post a Property">Saka sabon talla</h2>
+  <div class="panel">
+   <p class="notice" data-ha="Tallarka za ta fara bayyana a matsayin tana jiran amincewar Admin. Wannan sigar gwaji tana ajiye bayanai a wannan browser kawai; domin kowa ya ga talla daga wayarsa, sai an haɗa database." data-en="Your listing will first be marked as awaiting Admin approval. This demo stores data only in this browser; a shared database is needed for everyone to see listings.">Tallarka za ta fara bayyana a matsayin tana jiran amincewar Admin. Wannan sigar gwaji tana ajiye bayanai a wannan browser kawai; domin kowa ya ga talla daga wayarsa, sai an haɗa database.</p>
+   <form id="propertyForm">
+    <div class="formgrid">
+     <div class="field"><label data-ha="Nau'in kadara" data-en="Property type">Nau'in kadara</label><select id="pType" required><option value="Gida">Gida</option><option value="Fili">Fili</option><option value="Gona">Gona</option><option value="Shop">Shop</option></select></div>
+     <div class="field"><label data-ha="Nau'in ciniki" data-en="Listing type">Nau'in ciniki</label><select id="pPurpose"><option value="Sayarwa">Sayarwa</option><option value="Haya">Haya</option></select></div>
+     <div class="field"><label data-ha="Farashi (₦)" data-en="Price (₦)">Farashi (₦)</label><input id="pPrice" type="number" min="1" placeholder="Misali: 15000000" required></div>
+     <div class="field"><label data-ha="Wuri / Jiha" data-en="Location / State">Wuri / Jiha</label><input id="pLocation" placeholder="Misali: Kano, Nigeria" required></div>
+     <div class="field full"><label data-ha="Bayanin kadara" data-en="Description">Bayanin kadara</label><textarea id="pDescription" rows="3" required></textarea></div>
+     <div class="field"><label data-ha="Lambar waya" data-en="Phone number">Lambar waya</label><input id="pPhone" placeholder="234..." required></div>
+     <div class="field"><label data-ha="Hoton kadara (URL)" data-en="Property image (URL)">Hoton kadara (URL)</label><input id="pImage" type="url" placeholder="https://..."></div>
+    </div>
+    <button class="green" type="submit" data-ha="Aika talla ga Admin" data-en="Submit for Admin approval">Aika talla ga Admin</button>
+   </form>
+   <p id="formMessage" role="status"></p>
+  </div>
+ </section>
+ <section id="admin" class="wrap">
+  <h2 data-ha="Sashen Admin" data-en="Admin area">Sashen Admin</h2>
+  <div class="panel">
+   <p class="notice" data-ha="Wannan demo ne na browser guda. Kalmar gwaji: GADDAFI-ADMIN. Kada a yi amfani da wannan a matsayin tsaro na gaske; ainihin Admin yana buƙatar backend da login mai kariya." data-en="This is a single-browser demo. Demo password: GADDAFI-ADMIN. Do not treat this as real security; production Admin needs a protected backend and authentication.">Wannan demo ne na browser guda. Kalmar gwaji: GADDAFI-ADMIN. Kada a yi amfani da wannan a matsayin tsaro na gaske; ainihin Admin yana buƙatar backend da login mai kariya.</p>
+   <div id="adminLogin"><input id="adminPassword" type="password" placeholder="Admin password"><button class="green" id="adminEnter">Shiga Admin</button></div>
+   <div id="adminPanel" class="hidden"><div id="pendingList"></div></div>
+  </div>
+ </section>
+ <section id="about">
+  <h2 data-ha="Game da GADDAFI REAL ESTATE" data-en="About GADDAFI REAL ESTATE">Game da GADDAFI REAL ESTATE</h2>
+  <p data-ha="Manufarmu ita ce sauƙaƙa nemo, sayarwa da hayar gidaje, filaye da gonaki a Najeriya." data-en="Our goal is to make it easier to find, sell and rent houses, land and farms in Nigeria.">Manufarmu ita ce sauƙaƙa nemo, sayarwa da hayar gidaje, filaye da gonaki a Najeriya.</p>
+ </section>
+</main>
+<a class="whatsapp" href="https://wa.me/2349027238173" target="_blank" rel="noopener">WhatsApp Us</a>
+<footer>© <span id="year"></span> GADDAFI REAL ESTATE MARKETPLACE</footer>
 <script>
-function filterProperties(){
-const search=document.getElementById("search").value.toLowerCase();
-const type=document.getElementById("type").value;
-document.querySelectorAll(".card").forEach(card=>{
-const matchesText=card.innerText.toLowerCase().includes(search);
-const matchesType=!type||card.dataset.type===type;
-card.style.display=matchesText&&matchesType?"block":"none";
-});
+const $=id=>document.getElementById(id);
+const KEY='gaddafi_real_estate_listings_v1';
+const demo=[
+ {id:'demo1',type:'Gida',purpose:'Sayarwa',price:25000000,location:'Kano, Nigeria',description:'Misalin talla ne kawai. A saka ainihin bayanin kadara.',phone:'2349027238173',image:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900',status:'approved'},
+ {id:'demo2',type:'Fili',purpose:'Sayarwa',price:5000000,location:'Kano, Nigeria',description:'Misalin fili ne kawai; ba a tabbatar da wannan kadarar ba.',phone:'2349027238173',image:'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900',status:'approved'}
+];
+function getItems(){try{return JSON.parse(localStorage.getItem(KEY))||demo}catch(e){return demo}}
+function saveItems(items){localStorage.setItem(KEY,JSON.stringify(items))}
+function money(n){return '₦'+Number(n).toLocaleString('en-NG')}
+function render(){
+ const q=$('search').value.toLowerCase(),t=$('type').value,p=$('purpose').value;
+ const items=getItems().filter(x=>x.status==='approved'&&(!t||x.type===t)&&(!p||x.purpose===p)&&(`${x.type} ${x.location} ${x.description}`).toLowerCase().includes(q));
+ $('listingGrid').innerHTML=items.map(x=>`<article class="card"><img src="${safe(x.image||'https://placehold.co/800x500?text=Property')}" alt="Property photo" onerror="this.src='https://placehold.co/800x500?text=Property'"><div class="cardbody"><span class="badge">${safe(x.purpose)}</span><h3>${safe(x.type)}</h3><div class="price">${money(x.price)}</div><p>${safe(x.location)}</p><p class="muted">${safe(x.description)}</p><a class="btn green" target="_blank" rel="noopener" href="https://wa.me/${safe(x.phone.replace(/[^0-9]/g,''))}?text=${encodeURIComponent('Ina sha’awar wannan kadarar: '+x.type+' - '+x.location)}">Tuntuɓi mai talla</a></div></article>`).join('');
+ $('empty').textContent=items.length?'':'Ba a samu talla da ta dace ba.';
 }
-</script></body>
+function safe(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('propertyForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const item={id:'p'+Date.now(),type:$('pType').value,purpose:$('pPurpose').value,price:$('pPrice').value,location:$('pLocation').value,description:$('pDescription').value,phone:$('pPhone').value,image:$('pImage').value,status:'pending'};
+ const items=getItems();items.push(item);saveItems(items);e.target.reset();
+ $('formMessage').textContent='An aika tallarka. Tana jiran amincewar Admin a wannan browser.';
+});
+$('searchBtn').onclick=render;
+['search','type','purpose'].forEach(id=>$(id).addEventListener('input',render));
+$('adminEnter').onclick=()=>{
+ if($('adminPassword').value!=='GADDAFI-ADMIN'){alert('Kalmar sirri ba daidai ba ce.');return}
+ $('adminLogin').classList.add('hidden');$('adminPanel').classList.remove('hidden');renderPending();
+};
+function renderPending(){
+ const pending=getItems().filter(x=>x.status==='pending');
+ $('pendingList').innerHTML=pending.length?pending.map(x=>`<div class="panel" style="margin:12px 0"><b>${safe(x.type)} — ${money(x.price)}</b><p>${safe(x.location)} | ${safe(x.description)}</p><button class="green" onclick="decide('${x.id}','approved')">Amince</button> <button class="light" onclick="decide('${x.id}','rejected')">Ƙi</button></div>`).join(''):'Babu tallar da ke jiran amincewa.';
+}
+function decide(id,status){const items=getItems();const x=items.find(a=>a.id===id);if(x)x.status=status;saveItems(items);renderPending();render()}
+$('language').onchange=e=>{
+ const lang=e.target.value;document.documentElement.lang=lang;
+ document.querySelectorAll('[data-ha]').forEach(el=>el.textContent=el.dataset[lang]);
+ $('search').placeholder=lang==='ha'?'Nemi Kano, gida, fili...':'Search Kano, house, land...';
+ $('adminPassword').placeholder=lang==='ha'?'Kalmar sirrin Admin':'Admin password';
+};
+$('year').textContent=new Date().getFullYear();render();
+</script>
+</body>
 </html>
