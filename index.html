@@ -131,5 +131,47 @@ $('language').onchange=e=>{
 };
 $('year').textContent=new Date().getFullYear();render();
 </script>
+ <script>
+const SUPABASE_URL = 'https://ibtriwynyhpjrdzcyywl.supabase.co';
+const SUPABASE_KEY = 'PASTE_PUBLISHABLE_KEY_HERE';
+
+async function loadSupabaseProperties() {
+  try {
+    const response = await fetch(
+      `${SUPABASE_URL}/rest/v1/properties?select=id,title,price,location`,
+      {
+        headers: {
+          apikey: SUPABASE_KEY,
+          Authorization: `Bearer ${SUPABASE_KEY}`
+        }
+      }
+    );
+
+    if (!response.ok) throw new Error(await response.text());
+
+    const properties = await response.json();
+
+    if (properties.length) {
+      document.getElementById('listingGrid').innerHTML =
+        properties.map(p => `
+          <article class="card">
+            <div class="cardbody">
+              <h3>${safe(p.title)}</h3>
+              <div class="price">${money(p.price)}</div>
+              <p>${safe(p.location)}</p>
+              <span class="badge">Supabase</span>
+            </div>
+          </article>
+        `).join('');
+
+      document.getElementById('empty').textContent = '';
+    }
+  } catch (error) {
+    console.error('Supabase error:', error);
+  }
+}
+
+loadSupabaseProperties();
+</script>
 </body>
 </html>
